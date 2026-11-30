@@ -34,8 +34,8 @@
         },
         "paddingBottom": {
           "d": 40,
-          "m": 9,
-          "t": 40
+          "t": 40,
+          "m": 9
         }
       },
       "blocks": [
@@ -501,7 +501,6 @@
             "kicker": "The author",
             "lede": "Sophia Life writes from the field. For more than a decade she has studied the patterns in this book up close and practiced the principles that change them.",
             "name": "Sophia Life",
-            "names": "Carol Gilligan · Martin Buber · Jessica Benjamin · Terry Real · Otto Kernberg · Heinz Kohut · Donald Winnicott · Joseph Burgo · Daniel Schmachtenberger",
             "namesLabel": "The thinking behind the book",
             "paragraphs": [
               {
