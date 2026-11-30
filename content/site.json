@@ -89,9 +89,8 @@
             "type": "page"
           },
           "substack": {
-            "anchor": "essays",
-            "page": "pg_kpb904t192",
-            "type": "page"
+            "type": "url",
+            "url": "https://sophialife.substack.com/"
           },
           "youtube": {
             "type": "url",

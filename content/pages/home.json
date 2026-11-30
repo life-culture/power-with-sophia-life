@@ -541,24 +541,33 @@
             "buttonLabel": "Subscribe on Substack",
             "buttonLink": {
               "type": "url",
-              "url": "https://substack.com"
+              "url": "https://sophialife.substack.com/"
             },
             "cardLabel": "The quality of life",
             "essays": [
               {
-                "description": "[One sentence describing the essay.]",
-                "subheading": "[Subheading]",
-                "title": "[Essay title]"
+                "link": {
+                  "type": "url",
+                  "url": "https://sophialife.substack.com/p/the-leadership-imperative"
+                },
+                "subheading": "On Power, Crisis, and What it Will Take to Lead Differently",
+                "title": "The Leadership Imperative"
               },
               {
-                "description": "[One sentence describing the essay.]",
-                "subheading": "[Subheading]",
-                "title": "[Second essay title]"
+                "link": {
+                  "type": "url",
+                  "url": "https://sophialife.substack.com/p/the-adaptation-that-looks-like-strength"
+                },
+                "subheading": "How the Strategies That Kept You Safe Became the Walls That Keep You Alone",
+                "title": "The Adaptation That Looks Like Strength"
               },
               {
-                "description": "[One sentence describing the essay.]",
-                "subheading": "[Subheading]",
-                "title": "[Third essay title]"
+                "link": {
+                  "type": "url",
+                  "url": "https://sophialife.substack.com/p/looking-beneath-the-defense"
+                },
+                "subheading": "Why the Moments that Matter Most are the Hardest to Meet",
+                "title": "Looking Beneath the Defense"
               }
             ],
             "headline": "Read more from Sophia on Substack.",
