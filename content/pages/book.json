@@ -301,20 +301,7 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "Leave your email and Sophia will write the week Power With is released. You will also receive a copy of the poem "
-                    },
-                    {
-                      "type": "text",
-                      "text": "Power With, America",
-                      "marks": [
-                        {
-                          "type": "italic"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "."
+                      "text": "Leave your email and Sophia will write the week Power With is released. Before the book is released, you will also receive a section of the introduction."
                     }
                   ]
                 }
@@ -333,10 +320,10 @@
             "askName": true,
             "placeholder": "you@example.com",
             "buttonLabel": "Tell me when it is out",
-            "successMessage": "Almost there. Check your inbox to confirm, and the poem will follow.",
+            "successMessage": "Almost there. Check your inbox to confirm your place on the list.",
             "description": "",
             "heading": "",
-            "note": "The poem arrives today. Occasional letters from Sophia follow, with first word when the book launches. Unsubscribe at any time."
+            "note": "A section of the introduction arrives before launch, with first word when the book is released. Unsubscribe at any time."
           },
           "variant": "stacked"
         }
@@ -496,7 +483,7 @@
             "askName": false,
             "placeholder": "you@example.com",
             "buttonLabel": "Get on the list",
-            "successMessage": "Almost there. Check your inbox to confirm, and the poem will follow.",
+            "successMessage": "Almost there. Check your inbox to confirm your place on the list.",
             "description": "",
             "heading": ""
           },
