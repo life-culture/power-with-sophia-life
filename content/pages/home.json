@@ -39,8 +39,8 @@
           "type": "component/pw2-hero",
           "v": 1,
           "fields": {
-            "body": "Power With is for leaders who have built a great deal and still sense that something essential remains out of reach. Power With shows you how to hold your influence and stay connected to the people who matter most.",
-            "formLabel": "FREE · THE SPOKEN WORD",
+            "body": "Power With is for leaders who have built a great deal and still sense that something essential remains out of reach. It shows you how to hold your influence and stay connected to the people who matter most.",
+            "formLabel": "Find out when the book launches and when to get a copy.",
             "lead": "The strategies that produce success often erode the relationships success depends on.",
             "subtitle": "The Foundation of Lasting Influence",
             "title": "Power With"
@@ -55,7 +55,7 @@
           "fields": {
             "askName": false,
             "placeholder": "you@example.com",
-            "buttonLabel": "Send me the words",
+            "buttonLabel": "Get the book",
             "successMessage": "Almost there. Check your inbox to confirm, and the words will follow.",
             "description": "",
             "heading": "",
