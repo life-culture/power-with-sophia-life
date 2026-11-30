@@ -31,6 +31,11 @@
         "padding": {
           "d": "none",
           "m": "none"
+        },
+        "paddingBottom": {
+          "d": 40,
+          "m": 9,
+          "t": 40
         }
       },
       "blocks": [
