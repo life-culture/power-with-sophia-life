@@ -460,7 +460,8 @@
           "fields": {
             "headline": "Power With, America",
             "kicker": "Artistic Keynote",
-            "subline": "An invitation to a different kind of power. Delivered through poetry and movement, to an audience of people working to shape the country."
+            "subline": "An invitation to a different kind of power.",
+            "detail": "Delivered through poetry and movement, to an audience of people working to shape the country."
           }
         }
       ]
