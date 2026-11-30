@@ -58,8 +58,7 @@
             "buttonLabel": "Get the book",
             "successMessage": "Almost there. Check your inbox to confirm, and the words will follow.",
             "description": "",
-            "heading": "",
-            "note": "The written piece, free in your inbox today. You will also hear first when the book is released."
+            "heading": ""
           },
           "variant": "inline"
         }
