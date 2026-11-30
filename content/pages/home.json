@@ -458,7 +458,6 @@
           "type": "component/pw2-performance",
           "v": 1,
           "fields": {
-            "caption": "[YouTube link for the INC performance goes here]",
             "headline": "Power With, America",
             "kicker": "Artistic Keynote",
             "subline": "An invitation to a different kind of power. Delivered through poetry and movement, to an audience of people working to shape the country."
@@ -503,7 +502,7 @@
                 "text": "She paired that practice with years of study across depth psychology, attachment theory, developmental psychology, neuroscience, systems thinking, leadership theory and relational philosophy. The result is a synthesis written for the person living inside these patterns, and for the person who loves them."
               },
               {
-                "text": "Sophia is a coach and organizational consultant with a background in urban planning and product development. She writes The Quality of Life on Substack and lives in Boulder, Colorado. [Years in practice, notable clients and speaking credits.]"
+                "text": "Sophia is a coach and organizational consultant with a background in urban planning and product development. She writes The Quality of Life on Substack and lives in Boulder, Colorado."
               }
             ],
             "placeholder": "[Portrait from the recent shoot]"
