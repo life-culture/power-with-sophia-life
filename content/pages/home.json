@@ -39,9 +39,9 @@
           "type": "component/pw2-hero",
           "v": 1,
           "fields": {
-            "body": "Power With is for leaders who have built a great deal and still sense that something essential remains out of reach. It shows you how to hold your influence so the people closest to you grow stronger in your presence.",
+            "body": "Power With is for leaders who have built a great deal and still sense that something essential remains out of reach. Power With shows you how to hold your influence and stay connected to the people who matter most.",
             "formLabel": "FREE · THE SPOKEN WORD",
-            "lead": "The strategies that build success often erode the relationships success depends on.",
+            "lead": "The strategies that produce success often erode the relationships success depends on.",
             "subtitle": "The Foundation of Lasting Influence",
             "title": "Power With"
           }
@@ -92,7 +92,7 @@
           "type": "component/pw2-pattern",
           "v": 1,
           "fields": {
-            "closing": "Power With makes the pattern visible while it can still change.",
+            "closing": "Power With makes the pattern visible, while it can still change.",
             "headline": "The drive that builds companies can dismantle marriages.",
             "kicker": "The pattern",
             "paragraphs": [
@@ -100,7 +100,7 @@
                 "text": "Most people treat their success and their relational struggles as separate problems. The career is going well. The marriage is hard. Both run on the same operating system."
               },
               {
-                "text": "The strategies that win in competition are specific. Control, self-sufficiency, the refusal to be affected, the need to stay ahead. At home and on a team, those same strategies create distance. The cost builds so slowly that most people see it only once it runs deep."
+                "text": "The strategies that win in competition are specific. Control. Self-sufficiency. The refusal to be affected. The need to stay ahead. At home and on a team, those same strategies create distance. The cost builds slowly. Most people see it only after the damage is done."
               }
             ],
             "subhead": "The control that commands respect can silence the people who love you most. The armor that makes you formidable can make you unreachable."
@@ -137,19 +137,19 @@
           "fields": {
             "cards": [
               {
-                "body": "Every conversation shapes one. Every meeting, every dinner and every decision shapes the trust and safety of the people around you. You hold more power than you may realize.",
-                "definition": "Power is the capacity to shape outcomes.",
+                "body": "Every choice shapes the trust and safety of the people around you. You hold more power than you may realize.",
+                "definition": "Power is the capacity to shape outcomes and influence what happens next.",
                 "icon": "circle",
                 "label": "Power"
               },
               {
-                "body": "It can look like competence, decisiveness and strength. In a crisis it has its place. As a default it produces distance, distrust and isolation, slowly, beneath a life that still looks highly functional.",
+                "body": "It can look like competence, decisiveness and strength. A crisis can call for it. As a default it produces distance, mistrust and isolation. The cost grows slowly, beneath a life that still looks highly functional.",
                 "definition": "Power over is the use of influence to control.",
                 "icon": "over",
                 "label": "Power over"
               },
               {
-                "body": "It holds authority and relationship at the same time. You lead, decide and act while staying connected to the people your choices affect. It is the more disciplined orientation, and it asks more of you than power over ever did.",
+                "body": "It holds authority and relationship at the same time. You lead, decide and act while staying genuinely connected to the people your choices affect. It is the more disciplined orientation, and it asks more of you than power over ever did.",
                 "definition": "Power with is the use of influence to stay in relationship.",
                 "icon": "with",
                 "label": "Power with"
@@ -157,7 +157,7 @@
             ],
             "closing": "The trust you build carries forward in your absence. That is lasting influence.",
             "headline": "A language for power.",
-            "intro": "Three terms carry the whole book. They are simple to define. Once you hold them, you see every relationship, every team and every room differently.",
+            "intro": "This body of work rests on three terms. Together they form the framework of this book.",
             "kicker": "The framework"
           }
         }
@@ -202,7 +202,7 @@
               "type": "page"
             },
             "date": "Out January 2027.",
-            "description": "The strategies that build success often erode the relationships success depends on. Four parts and ten principles show you how to hold your influence and stay connected to the people who matter most.",
+            "description": "Power With is for anyone who has lived beside defended strength or carried it. It names the pattern with precision and without contempt. It treats power as the capacity to shape outcomes and shows how to hold that capacity in relationship, at home and at work. It reads like a serious leadership book because it is one.",
             "kicker": "The book",
             "photo": {
               "alt": "Two copies of Power With by Sophia Life leaning on a stone step in afternoon light, with window shadows falling across them",
@@ -330,61 +330,61 @@
               {
                 "icon": "i1",
                 "line": "Staying present through discomfort.",
-                "name": "Emotional regulation",
+                "name": "EMOTIONAL REGULATION",
                 "number": "01"
               },
               {
                 "icon": "i2",
                 "line": "Prioritizing another's experience when it matters most.",
-                "name": "Empathy",
+                "name": "EMPATHY",
                 "number": "02"
               },
               {
                 "icon": "i3",
                 "line": "Receiving another person's world.",
-                "name": "Listening",
+                "name": "LISTENING",
                 "number": "03"
               },
               {
                 "icon": "i4",
                 "line": "Remaining teachable while staying yourself.",
-                "name": "Humility",
+                "name": "HUMILITY",
                 "number": "04"
               },
               {
                 "icon": "i5",
                 "line": "Holding more than one perspective.",
-                "name": "Understanding",
+                "name": "UNDERSTANDING",
                 "number": "05"
               },
               {
                 "icon": "i6",
                 "line": "Transforming control into connection.",
-                "name": "Relationality",
+                "name": "RELATIONALITY",
                 "number": "06"
               },
               {
                 "icon": "i7",
-                "line": "Aligning word, action and energy.",
-                "name": "Integrity",
+                "line": "The refusal to manipulate. Aligning word, action, and intent.",
+                "name": "INTEGRITY",
                 "number": "07"
               },
               {
                 "icon": "i8",
                 "line": "Building safety through consistency, transparency and care.",
-                "name": "Trust",
+                "name": "TRUST",
                 "number": "08"
               },
               {
                 "icon": "i9",
                 "line": "Owning your impact.",
-                "name": "Responsibility",
+                "name": "RESPONSIBILITY",
                 "number": "09"
               },
               {
                 "icon": "i10",
-                "line": "Coming back.",
-                "name": "Repair",
+                "line": "Restoring connection after rupture.",
+                "name": "REPAIR",
                 "number": "10"
               }
             ],
@@ -423,16 +423,17 @@
             "closing": "The inner work is the leadership work.",
             "columns": [
               {
-                "body": "It comes with the title. It can compel compliance and direct behavior. Compliance is its ceiling.",
+                "body": "Positional authority comes with the title. It is conferred by organizational structure, by hierarchy, by the power to hire and fire, reward and punish. Positional authority can compel compliance, direct behavior, and it can make people do what you say. What it cannot do is make people trust you.",
                 "label": "Positional authority"
               },
               {
-                "body": "It accumulates through trust. People bring you problems early. They tell you what they tell no one else. They commit to decisions they did not make, and they stay when they could leave.",
+                "body": "Relational authority operates differently. It accumulates through repeated demonstrations of trustworthiness: consistency between words and actions, genuine care for others' experience, willingness to be influenced, capacity to acknowledge your impact and repair when needed. Relational authority does not compel.",
                 "label": "Relational authority"
               }
             ],
             "headline": "The authority people follow by choice.",
-            "kicker": "For leaders"
+            "kicker": "For leaders",
+            "intro": "Authority can be granted or it can be earned. Every leader has encountered both, and most rely on one more than the other without examining the difference. Understanding where your authority actually comes from, and what it can and cannot produce, will determine whether the people around you are following you or simply complying with you."
           }
         }
       ]
@@ -467,7 +468,7 @@
             "caption": "[YouTube link for the INC performance goes here]",
             "headline": "Power With, America",
             "kicker": "Artistic Keynote",
-            "subline": "An artistic keynote for an influential audience."
+            "subline": "An invitation to a different kind of power. Delivered through poetry and movement, to an audience of people working to shape the country."
           }
         }
       ]
@@ -605,7 +606,7 @@
           "type": "component/pw2-final",
           "v": 1,
           "fields": {
-            "headline": "Influence that keeps the relationship intact.",
+            "headline": "How you hold power changes what you create.",
             "line": "Leave your email to find out when the book launches and when to get a copy."
           }
         },
