@@ -205,7 +205,7 @@
               "page": "pg_kpb904t192",
               "type": "page"
             },
-            "date": "Out January 2027.",
+            "date": "Out February 2027.",
             "description": "Power With is for anyone who has lived beside defended strength or carried it. It names the pattern with precision and without contempt. It treats power as the capacity to shape outcomes and shows how to hold that capacity in relationship, at home and at work. It reads like a serious leadership book because it is one.",
             "kicker": "The book",
             "photo": {
@@ -266,7 +266,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "Before the book is released, you will also receive a section of the introduction."
+                      "text": "Before the book is released you will receive the introduction."
                     }
                   ]
                 }
@@ -288,7 +288,7 @@
             "successMessage": "Almost there. Check your inbox to confirm your place on the list.",
             "description": "",
             "heading": "",
-            "note": "A section of the introduction arrives before launch, with first word when the book is released. Unsubscribe at any time."
+            "note": "The introduction arrives before launch, with first word when the book is released. Unsubscribe at any time."
           },
           "variant": "stacked"
         }
@@ -323,7 +323,7 @@
           "fields": {
             "closing": "Each return is the practice.",
             "headline": "10 principles make power with possible.",
-            "intro": "Each principle is a practice. Each one closes with a single action you can begin today.\nTogether they build the capacity to stay connected under pressure.",
+            "intro": "Each principle is a practice. Each offers a single action you can begin today.\nTogether they build the capacity to stay connected under pressure.",
             "items": [
               {
                 "icon": "i1",
